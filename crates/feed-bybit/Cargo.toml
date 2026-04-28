@@ -1,0 +1,16 @@
+[package]
+name = "feed_bybit"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+orderbook = { path = "../orderbook" }
+metrics = { path = "../metrics" }
+tokio = { workspace = true }
+tokio-tungstenite = { workspace = true }
+futures-util = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+rust_decimal = { workspace = true }
